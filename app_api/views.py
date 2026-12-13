@@ -26,7 +26,7 @@ class ServerResponseView(viewsets.ModelViewSet):
     queryset=ServerResponse.objects.all()
     serializer_class=ServerResponseSerializer
 
-#url, куда приходит post request from ozon ( push уведомление) в формате json on поступившем заказе
+#url, куда приходит post request from ozon ( push уведомление) в формате json o поступившем заказе
 @csrf_exempt #отключает защиту csrf
 def ozon_push_new(request):#receives a notification from ozon on a new order
     if request.method == 'POST':
@@ -271,8 +271,6 @@ def ozon_push_new(request):#receives a notification from ozon on a new order
     #а функция в какой-то момент просто ничего не возвращает — то есть возвращает None
 
 
-
-
 #url, куда приходит уведомление от ю-касса. Используется для изменения статуса заказа на "succeeded"
 #и формирования заказа на отпрвку в СДЕК
 @csrf_exempt #отключает защиту csrf
@@ -482,7 +480,7 @@ def get_ozon_fbo_remainder (request):
   skus_array = []
   headers = {
               "Client-Id": "1711314",
-              "Api-Key": 'b54f0a3f-2e1a-4366-807e-165387fb5ba7'
+              "Api-Key": '7b3bec1a-c1d9-4314-b5be-a44d6a4785bc'
           }
   for product in products:
     if product.ozon_sku:
@@ -508,9 +506,6 @@ def get_ozon_fbo_remainder (request):
   
   messages.error(request,f'Status code: {status_code}')
   return redirect ('dashboard')
-
-
-
 
 #===================================WB Reference Data===========================================
 def wb_test(request):
@@ -698,7 +693,7 @@ def wb_seller_warehouse_list(request):
 def wb_synchronize_orders_with_ozon_ver_1 (request):
     headers_ozon = {
         "Client-Id": "1711314",
-        "Api-Key": 'b54f0a3f-2e1a-4366-807e-165387fb5ba7'
+        "Api-Key": '7b3bec1a-c1d9-4314-b5be-a44d6a4785bc'
         }
     doc_type = DocumentType.objects.get(name="Продажа ТМЦ")
     status='initiated by wb'

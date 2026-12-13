@@ -7,7 +7,7 @@ from .models import AutoBrand, AutoModel, AutoModification
 def load_auto_brands(request):
     headers = {
                 "Client-Id": "1711314",
-                "Api-Key": 'b54f0a3f-2e1a-4366-807e-165387fb5ba7'
+                "Api-Key": '7b3bec1a-c1d9-4314-b5be-a44d6a4785bc'
             }
     
     task = {
@@ -35,7 +35,7 @@ def load_auto_brands(request):
 def load_auto_models(request):
     headers = {
                 "Client-Id": "1711314",
-                "Api-Key": 'b54f0a3f-2e1a-4366-807e-165387fb5ba7'
+                "Api-Key": '7b3bec1a-c1d9-4314-b5be-a44d6a4785bc'
             }
     
     task = {
@@ -64,7 +64,7 @@ def load_auto_models(request):
 def load_auto_modifications(request):
     headers = {
                 "Client-Id": "1711314",
-                "Api-Key": 'b54f0a3f-2e1a-4366-807e-165387fb5ba7'
+                "Api-Key": '7b3bec1a-c1d9-4314-b5be-a44d6a4785bc'
             }
     
     task = {

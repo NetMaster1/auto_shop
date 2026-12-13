@@ -87,7 +87,7 @@ def change_ozon_qnt_for_short_deflectors (request):
                 if product.ozon_id:
                     headers = {
                         "Client-Id": "1711314",
-                        "Api-Key": 'b54f0a3f-2e1a-4366-807e-165387fb5ba7'
+                        "Api-Key": '7b3bec1a-c1d9-4314-b5be-a44d6a4785bc'
                     }
             
                     #update quantity of products at ozon warehouse making it equal to OOC warehouse
@@ -187,7 +187,7 @@ def upload_reviews_from_ozon(request):
     while check:
         headers = {
             "Client-Id": "1711314",
-            "Api-Key": 'b54f0a3f-2e1a-4366-807e-165387fb5ba7'
+            "Api-Key": '7b3bec1a-c1d9-4314-b5be-a44d6a4785bc'
         }
         task = {
                 "last_id": last_id,

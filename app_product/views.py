@@ -83,7 +83,7 @@ def create_product(request):
             #if product.ozon_id is None:
             headers = {
                 "Client-Id": "1711314",
-                "Api-Key": 'b54f0a3f-2e1a-4366-807e-165387fb5ba7'
+                "Api-Key": '7b3bec1a-c1d9-4314-b5be-a44d6a4785bc'
             }
 
             if 'Дефлектор капота' in row.Title:              
@@ -788,7 +788,7 @@ def update_ozon_hashtag(request):
     window_deflector=ProductCategory.objects.get(name='Дефлектор двери')
     headers = {
                 "Client-Id": "1711314",
-                "Api-Key": 'b54f0a3f-2e1a-4366-807e-165387fb5ba7'
+                "Api-Key": '7b3bec1a-c1d9-4314-b5be-a44d6a4785bc'
             }
     items_list=[]
     products=Product.objects.filter(update_true=True)
@@ -837,7 +837,7 @@ def update_ozon_what_for_brand_field(request):
     
     headers = {
                 "Client-Id": "1711314",
-                "Api-Key": 'b54f0a3f-2e1a-4366-807e-165387fb5ba7'
+                "Api-Key": '7b3bec1a-c1d9-4314-b5be-a44d6a4785bc'
             }
     window_deflector=ProductCategory.objects.get(name='Дефлектор двери')
     products=Product.objects.filter(update_true=True, category=window_deflector)
@@ -932,7 +932,7 @@ def add_rich_content (request):
     window_deflector=ProductCategory.objects.get(name='Дефлектор двери')
     headers = {
                 "Client-Id": "1711314",
-                "Api-Key": 'b54f0a3f-2e1a-4366-807e-165387fb5ba7'
+                "Api-Key": '7b3bec1a-c1d9-4314-b5be-a44d6a4785bc'
             }
     items_list=[]
     products=Product.objects.filter(ozon_true=True)
@@ -1066,7 +1066,7 @@ def add_rich_content (request):
 def update_hood_deflector_attributes (request):
     headers = {
                 "Client-Id": "1711314",
-                "Api-Key": 'b54f0a3f-2e1a-4366-807e-165387fb5ba7'
+                "Api-Key": '7b3bec1a-c1d9-4314-b5be-a44d6a4785bc'
             }
     file = request.FILES["file_name"]
     df1 = pandas.read_excel(file)
@@ -1105,7 +1105,7 @@ def update_hood_deflector_attributes (request):
 def update_product_name (request):
     headers = {
                     "Client-Id": "1711314",
-                    "Api-Key": 'b54f0a3f-2e1a-4366-807e-165387fb5ba7'
+                    "Api-Key": '7b3bec1a-c1d9-4314-b5be-a44d6a4785bc'
                 }
     if request.method == "POST":
         file = request.FILES["file_name"]
@@ -1145,7 +1145,7 @@ def update_product_name (request):
 def update_window_deflector_some_attributes(request):
     headers = {
                 "Client-Id": "1711314",
-                "Api-Key": 'b54f0a3f-2e1a-4366-807e-165387fb5ba7'
+                "Api-Key": '7b3bec1a-c1d9-4314-b5be-a44d6a4785bc'
             }
     window_deflector=ProductCategory.objects.get(name='Дефлектор двери')
     products=Product.objects.filter(category=window_deflector)
@@ -1199,7 +1199,7 @@ def getting_ozon_id_and_ozon_sku (request):
     if request.user.is_authenticated:
         headers = {
                     "Client-Id": "1711314",
-                    "Api-Key": 'b54f0a3f-2e1a-4366-807e-165387fb5ba7'
+                    "Api-Key": '7b3bec1a-c1d9-4314-b5be-a44d6a4785bc'
                 }
         if request.method == "POST":
             file = request.FILES["file_name"]
@@ -1281,7 +1281,7 @@ def zero_ozon_qnty(request):
     products=Product.objects.all()
     headers = {
                 "Client-Id": "1711314",
-                "Api-Key": 'b54f0a3f-2e1a-4366-807e-165387fb5ba7'
+                "Api-Key": '7b3bec1a-c1d9-4314-b5be-a44d6a4785bc'
             }
     stock_arr=[]
     n=0
@@ -1330,7 +1330,7 @@ def synchronize_ozon_qnty(request):
     if request.method == "POST":
         headers = {
                         "Client-Id": "1711314",
-                        "Api-Key": 'b54f0a3f-2e1a-4366-807e-165387fb5ba7'
+                        "Api-Key": '7b3bec1a-c1d9-4314-b5be-a44d6a4785bc'
                     }
         
         stock_arr=[]
@@ -1409,7 +1409,7 @@ def update_ozon_prices(request):
     if request.user.is_authenticated:
         headers = {
                     "Client-Id": "1711314",
-                    "Api-Key": 'b54f0a3f-2e1a-4366-807e-165387fb5ba7'
+                    "Api-Key": '7b3bec1a-c1d9-4314-b5be-a44d6a4785bc'
                 }
         if request.method == "POST":
             file = request.FILES["file_name"]
@@ -1474,7 +1474,7 @@ def update_ozon_prices(request):
 def update_ozon_images(request):
     headers = {
                 "Client-Id": "1711314",
-                "Api-Key": 'b54f0a3f-2e1a-4366-807e-165387fb5ba7'
+                "Api-Key": '7b3bec1a-c1d9-4314-b5be-a44d6a4785bc'
             }
     if request.method == "POST":
         file = request.FILES["file_name"]
@@ -1531,7 +1531,7 @@ def add_items_to_elastic_action_ozon(request):
     dateTime=dT_utcnow+tdelta
     headers = {
                 "Client-Id": "1711314",
-                "Api-Key": 'b54f0a3f-2e1a-4366-807e-165387fb5ba7'
+                "Api-Key": '7b3bec1a-c1d9-4314-b5be-a44d6a4785bc'
             }
    
     task = {
@@ -1619,7 +1619,7 @@ def delivery_auto(request):
         length_missing={}
         headers = {
                     "Client-Id": "1711314",
-                        "Api-Key": 'b54f0a3f-2e1a-4366-807e-165387fb5ba7'
+                        "Api-Key": '7b3bec1a-c1d9-4314-b5be-a44d6a4785bc'
                 }
         ozon_stock_arr=[]
         
@@ -1866,7 +1866,7 @@ def inventory (request):
             wb_headers = {"Authorization": "eyJhbGciOiJFUzI1NiIsImtpZCI6IjIwMjYwOTAzdjEiLCJ0eXAiOiJKV1QifQ.eyJhY2MiOjEsImVudCI6MSwiZXhwIjoxODA2Njk3ODQ5LCJpZCI6IjAxYTBmYmJjLWNiY2MtNzcwMC05NjdiLTFiODY2ODcwZmE1MSIsImlpZCI6MTAyMjEwNjAwLCJvaWQiOjQyNDU1NDUsInMiOjE2MTI2LCJzaWQiOiJkZDQ2MDQ1Mi03NWQzLTQ0OTktOWU4OC1jMjVhNTE1NzBhNzIiLCJ0IjpmYWxzZSwidWlkIjoxMDIyMTA2MDB9.xC2c2k2Ktg2b_ElHUdWIh5hFkWvQ3ELSOLuoYrr-497vxtERoe3FEl7PIUUWStRCotdGIAlwyDmTCVY4e_UJdA"}
             ozon_headers = {
                     "Client-Id": "1711314",
-                        "Api-Key": 'b54f0a3f-2e1a-4366-807e-165387fb5ba7'
+                        "Api-Key": '7b3bec1a-c1d9-4314-b5be-a44d6a4785bc'
                 }
             dict_new_article={}
             length_missing={}
@@ -2019,7 +2019,7 @@ def inventory_manual (request):
         wb_headers = {"Authorization": "eyJhbGciOiJFUzI1NiIsImtpZCI6IjIwMjYwOTAzdjEiLCJ0eXAiOiJKV1QifQ.eyJhY2MiOjEsImVudCI6MSwiZXhwIjoxODA2Njk3ODQ5LCJpZCI6IjAxYTBmYmJjLWNiY2MtNzcwMC05NjdiLTFiODY2ODcwZmE1MSIsImlpZCI6MTAyMjEwNjAwLCJvaWQiOjQyNDU1NDUsInMiOjE2MTI2LCJzaWQiOiJkZDQ2MDQ1Mi03NWQzLTQ0OTktOWU4OC1jMjVhNTE1NzBhNzIiLCJ0IjpmYWxzZSwidWlkIjoxMDIyMTA2MDB9.xC2c2k2Ktg2b_ElHUdWIh5hFkWvQ3ELSOLuoYrr-497vxtERoe3FEl7PIUUWStRCotdGIAlwyDmTCVY4e_UJdA"}
         ozon_headers = {
                 "Client-Id": "1711314",
-                    "Api-Key": 'b54f0a3f-2e1a-4366-807e-165387fb5ba7'
+                    "Api-Key": '7b3bec1a-c1d9-4314-b5be-a44d6a4785bc'
             }
         dict_new_article={}
         length_missing={}
@@ -2168,7 +2168,7 @@ def return_product (request):
         wb_headers = {"Authorization": "eyJhbGciOiJFUzI1NiIsImtpZCI6IjIwMjYwMzAydjEiLCJ0eXAiOiJKV1QifQ.eyJhY2MiOjMsImVudCI6MSwiZXhwIjoxNzkwMjgxNDk1LCJmb3IiOiJzZWxmIiwiaWQiOiIwMTlkMjkzZi0xY2MwLTdjNGMtYjJiNi03ZGVkNWU2YWEwYTUiLCJpaWQiOjEwMjIxMDYwMCwib2lkIjo0MjQ1NTQ1LCJzIjo4MTY2Miwic2lkIjoiZGQ0NjA0NTItNzVkMy00NDk5LTllODgtYzI1YTUxNTcwYTcyIiwidCI6ZmFsc2UsInVpZCI6MTAyMjEwNjAwfQ.uJFJU8Ffebme-qp6b42cx-c61fHM_7ee1At0IcQ_Kx14D8LvCUMVvRrvMJEHdR9BRb3w9xrEpVBbBco1lr_m2g"}
         ozon_headers = {
                 "Client-Id": "1711314",
-                    "Api-Key": 'b54f0a3f-2e1a-4366-807e-165387fb5ba7'
+                    "Api-Key": '7b3bec1a-c1d9-4314-b5be-a44d6a4785bc'
             }
         dict_new_article={}
         length_missing={}
@@ -2294,7 +2294,7 @@ def sign_off_product (request):
         wb_headers = {"Authorization": "eyJhbGciOiJFUzI1NiIsImtpZCI6IjIwMjYwMzAydjEiLCJ0eXAiOiJKV1QifQ.eyJhY2MiOjMsImVudCI6MSwiZXhwIjoxNzkwMjgxNDk1LCJmb3IiOiJzZWxmIiwiaWQiOiIwMTlkMjkzZi0xY2MwLTdjNGMtYjJiNi03ZGVkNWU2YWEwYTUiLCJpaWQiOjEwMjIxMDYwMCwib2lkIjo0MjQ1NTQ1LCJzIjo4MTY2Miwic2lkIjoiZGQ0NjA0NTItNzVkMy00NDk5LTllODgtYzI1YTUxNTcwYTcyIiwidCI6ZmFsc2UsInVpZCI6MTAyMjEwNjAwfQ.uJFJU8Ffebme-qp6b42cx-c61fHM_7ee1At0IcQ_Kx14D8LvCUMVvRrvMJEHdR9BRb3w9xrEpVBbBco1lr_m2g"}
         ozon_headers = {
                 "Client-Id": "1711314",
-                    "Api-Key": 'b54f0a3f-2e1a-4366-807e-165387fb5ba7'
+                    "Api-Key": '7b3bec1a-c1d9-4314-b5be-a44d6a4785bc'
             }
         dict_new_article={}
         length_missing={}
@@ -3391,7 +3391,7 @@ def wb_ozon_sync(request):
     #         if product.ozon_id:
     #             headers_ozon = {
     #                 "Client-Id": "1711314",
-    #                     "Api-Key": 'b54f0a3f-2e1a-4366-807e-165387fb5ba7'
+    #                     "Api-Key": '7b3bec1a-c1d9-4314-b5be-a44d6a4785bc'
     #             }
     #             stock_dict={
     #                 "offer_id": str(product.article),
