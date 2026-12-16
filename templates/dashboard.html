@@ -23,27 +23,32 @@
     <div class="container">
         ==========================CREATE OZON PRODUCT====================================
         <div class="row m-auto mt-3 ">
-            <div class="col-2">
-                Title
-                <form action="{% url 'create_product' %}" method="POST" enctype="multipart/form-data" >
-                    {% csrf_token %}
-
-                
-                            <label for="file_name">
-                                <h5>Введите файл в формате Excel для Оzon <br>
-                                Если наименование с таким артикулом отсутсвует в erms, то создаёт новое наименование в таблице<br>
-                                Product. Одновременно создаёт новое или обновляет существующее наименование на mp ozon. Обновляет<br>
-                                поля: image, price, name;
-                            </h5>
-
-                            </label>
+       
+            <form action="{% url 'create_product' %}" method="POST" enctype="multipart/form-data" >
+                {% csrf_token %}
+                <label for="file_name">
+                    <div class="row">
+                        <h3>Введите файл в формате Excel для Оzon</h3>
+                        <br>
+                        <br>
+                    </div>                   
+                    <div class="row pl-4">                   
+                        Если наименование с таким артикулом отсутсвует в erms, то создаёт новое наименование в таблице<br>
+                        Product. Одновременно создаёт новое или обновляет существующее наименование на mp ozon. Обновляет<br>
+                        поля: image, price, name;
+                    </div>  
+                </label>
                     
-                
-                            <input type="file" class='form-control' id="file_name" name="file_name" required>
+                <div class="row">
+                    <div class="col-3">
+                        <input type="file" class='form-control' id="file_name" name="file_name" required>
+                    </div>
+                    <div class="col-4">
+                         <input type="submit" value="Создать позицию на озон" class="btn btn-sm btn-block btn-outline-dark clear_storage">
+                    </div> 
+                </div>
                     
-                <input type="submit" value="Создать позицию на озон"
-                    class="btn btn-sm btn-block btn-outline-dark clear_storage">
-            </div>
+            
             </form>
             <br>
         </div>
@@ -145,7 +150,7 @@
         </div>
         ========================UPDATE OZON PRICES======================================
         <div class="row m-auto mt-3 ">
-            <div class="col-2">
+            <div class="col-6">
                 <form action="{% url 'update_ozon_prices' %}" method="POST" enctype="multipart/form-data" >
                     {% csrf_token %}
 
@@ -410,10 +415,14 @@
         свои остатки при получении возвратов. Так как мы не знаем, в каком состоянии находятся товары, мы синхро
         наши остатки из erms с WB. После проверки возвратов сделать возврат на наш склад вручную. Документ Возврат 
         изменять кол-во в erms, на озон и на WB.
-
-        <a href="{% url 'synchronize_wb_qnty' %}">
-            <input type="button" value="Обновить остатки на WB из erms" class="btn btn-block btn-outline-primary" style="width: 10rem" > 
-        </a>
+        <div class="row">
+            <div class="col-4">
+                 <a href="{% url 'synchronize_wb_qnty' %}">
+                    <input type="button" value="Обновить остатки на WB из erms" class="btn btn-block btn-outline-primary" style="width: 20rem" > 
+                </a>
+            </div>
+        </div>
+       
    
         ===========================ПОСТУПЛЕНИЕ ТМЦ================================================
         Корректирует остатки в erms, на озон и на WB.

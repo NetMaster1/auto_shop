@@ -1438,12 +1438,14 @@ def update_ozon_prices(request):
                             "auto_action_enabled": "UNKNOWN",
                             "auto_add_to_ozon_actions_list_enabled": "UNKNOWN",
                             "currency_code": "RUB",
-                            "min_price": str(row.Min_Price),
+                            "declared_price": "1000", #Объявленная стоимость
+                            "manage_elastic_boosting_through_price": True,
+                            "min_price": str(row.Min_Price),#ограничение для акций и стратегиц
                             "min_price_for_auto_actions_enabled": True,
-                            "net_price": str(row.Wholesale_Price),
+                            "net_price": str(row.Wholesale_Price),#себестоимость
                             "offer_id": "",
-                            "old_price": str(row.Old_Price),
-                            "price": str(row.Retail_Price),
+                            "old_price": str(row.Old_Price),#зачеркнутая цена
+                            "price": str(row.Retail_Price),#предельная цена
                             "price_strategy_enabled": "UNKNOWN",
                             "product_id": product.ozon_id,
                             "quant_size": 1,

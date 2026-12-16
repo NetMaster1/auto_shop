@@ -16,7 +16,7 @@ def scheduled_dispatch():
 def wb_synchronize_orders_with_ozon ():
     headers_ozon = {
         "Client-Id": "1711314",
-        "Api-Key": 'b54f0a3f-2e1a-4366-807e-165387fb5ba7'
+        "Api-Key": '7b3bec1a-c1d9-4314-b5be-a44d6a4785bc'
         }
     doc_type = DocumentType.objects.get(name="Продажа ТМЦ")
     status='initiated by wb'
@@ -237,7 +237,7 @@ def list_of_sdek_offices_update ():
 def update_ozon_min_price_timer ():
     headers = {
         "Client-Id": "1711314",
-        "Api-Key": 'b54f0a3f-2e1a-4366-807e-165387fb5ba7'
+        "Api-Key": '7b3bec1a-c1d9-4314-b5be-a44d6a4785bc'
         }
     products=Product.objects.all()
     product_id_list=[]
